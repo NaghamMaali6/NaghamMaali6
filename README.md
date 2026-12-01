@@ -27,7 +27,7 @@ Senior **Computer Engineering** student at **Birzeit University** building full-
 
 ---
 
-cv: https://drive.google.com/drive/folders/1HrJWgu2rjsDwmSHMGphbKMG4dWYybj2f?usp=sharing
+cv: https://drive.google.com/file/d/1Vnc2EhFQMpwvcHYUs8depBMOngcN3p_W/view?usp=sharing
 
 
 
