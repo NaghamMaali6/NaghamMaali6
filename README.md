@@ -7,70 +7,25 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently a computer engineering student at Birzeit university 
 -->
-Hi there 👋
+### Hi, I'm Nagham Maali 👋
 
-I'm Nagham Maali
+Senior **Computer Engineering** student at **Birzeit University** building full-stack software, Android apps, ML/data pipelines, and low-level/embedded systems.
 
-I’m currently a computer engineering student at Birzeit university
+- 💼 **Full-Stack Developer Intern @ The National Bank:** Worked on backend & frontend features, APIs, databases, and web/mobile workflows using Java, Spring Boot, JavaScript, HTML/CSS, Python, and SQL.
+- 👓 **Graduation Project — SmartSight:** Building offline AI assistive smart glasses with real-time perception, voice/OCR features, and embedded hardware integration (in progress).
+- 📱 **Current Focus:** Android development (`Android Studio`), full-stack engineering (`Spring Boot`), and data/ML workflows.
+- 📫 **Email:** [naghammaali77@gmail.com](mailto:naghammaali77@gmail.com) · **LinkedIn:** [Nagham Maali](www.linkedin.com/in/nagham-maali-34a76724b)
 
-Emails:
+---
 
-naghammaali77@gmail.com
+### What I Build & Use
 
-11.6.2003N@gmail.com
+- **Languages:** Java, Python, C, JavaScript, HTML & CSS, SQL, Verilog HDL, MIPS Assembly, MATLAB
+- **Frameworks, Mobile & Tools:** Spring Boot, Android Studio, JavaFX, Git & GitHub, Linux (IPC, Sockets, Multi-threading)
+- **Data & ML:** Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
+- **Databases & Core CS:** MySQL, Database Design, REST/JSON APIs, Operating Systems, Computer Networks, Cryptography, Digital & Embedded Systems
 
+---
 
-Skills:
-
-• C
-
-• Python 
-
-• Java
-
-• HTML & CSS
-
-• AI
-
-• Matlab 
-
-• Database management and SQL
-
-• Computer Networks
-
-• Verilog HDL 
-
-• communication systems
-
-• computer Architecture
-
-• MIPS Assembly
-
-• PSpice and Electricity
-
-• Operating Systems 
-
-• Mathematics 
-
-• Cryptography 
-
-• G Suite
-
-• MS Office
-
-• Adaptability 
-
-• Work under pressure
-
-• Reporting 
-
-• Time Management 
-
-• Electronic and digital circuits
-
-• Linux
-
-
-CV: 
 
 
